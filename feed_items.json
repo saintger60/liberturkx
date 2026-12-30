@@ -1,10 +1,5 @@
 [
   {
-    "text": "claude'un nsa'in 25 yıllık şifresini kırması bir şov değil, siber istihbaratta yeni bir safhadır. yapay zeka, mevcut kriptografik güvenlik mimarisini çökertmeye başladığında ne finansal mahremiyet kalır ne de milli siber savunma. hazırlıksız yakalananlar bedelini ağır…",
-    "news_link": "https://www.coindesk.com/tech/2026/10/17/wow-it-s-a-real-discovery-claude-cracks-a-25-year-nsa-number-mystery",
-    "published_at": "2026-10-17T10:22:06.814472+00:00"
-  },
-  {
     "text": "bitcoin'de sadece yön bahisleri dönemi bitiyor; küresel sermaye türev ve hedge mekanizmalarıyla piyasayı disipline ediyor. enflasyondan kaçıp bilinçsizce spot pozisyon alan türk yatırımcısı için risk yönetimi yapmamak, doğrudan manipülasyona açık hedef olmak demektir.",
     "news_link": "https://www.coindesk.com/daybook-us/2026/10/21/bitcoin-risk-management-grows-more-popular-as-the-just-bet-on-price-era-fades",
     "published_at": "2026-10-21T11:25:50.028953+00:00"
@@ -98,5 +93,10 @@
     "text": "avrupa merkezli 57 yeni unicorn küresel sermayenin yönünü gösteriyor. türkiye ise yüksek risk primi ve likidite darlığı sebebiyle bu devasa transferin dışında kalıyor. beyin göçü derinleşirken teknolojiye olan dış bağımlılığımız katlanarak artacak.",
     "news_link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
     "published_at": "2026-12-26T00:58:53.617280+00:00"
+  },
+  {
+    "text": "bittensor ağındaki 36 milyon dolarlık hack bir güvenlik açığı değil, planlı bir likidite operasyonudur. tl enflasyonundan kaçıp yapay zeka tokenlarında pozisyon alan türk yatırımcısı yine hedefte. küresel sermaye vaatlerle topladığı parayı bir gecede buharlaştırıyor.",
+    "news_link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "published_at": "2026-12-30T13:52:26.532900+00:00"
   }
 ]
